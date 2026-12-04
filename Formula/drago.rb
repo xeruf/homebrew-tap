@@ -1,8 +1,8 @@
 class Drago < Formula
   desc "Drag and drop files out of the macOS terminal (native dragon/ripdrag alternative)"
   homepage "https://github.com/xeruf/drago"
-  url "https://github.com/xeruf/drago/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "4d5f0915590be00461631e51c6cf3f2aad8bfb3626da79eaf686db7ff2a21a61"
+  url "https://github.com/xeruf/drago/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "9b6717f26af72dc85622f94cf6213f3bae6f185abee35f6fbddc0fbad3e81b9a"
   license "GPL-3.0-only"
   head "https://github.com/xeruf/drago.git", branch: "main"
 
